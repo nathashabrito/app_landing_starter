@@ -1,7 +1,8 @@
+import Home from "@/components/Home/Home";
 import React from "react";
 
 const HomePage = () => {
-  return <div className="text-8xl text-red-900">WEBDEV WARRIORS</div>;
+  return <div><Home /></div>;
 };
 
 export default HomePage;
